@@ -77,3 +77,7 @@ Les images et le journal vont dans un dossier `bidalot_rs` du dossier temporaire
 Des cotes réelles ou des photos de détail aideraient beaucoup à corriger le modèle.
 
 Modèle et scripts réalisés avec l'aide de Claude (Anthropic).
+
+## Licence
+
+[CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/deed.fr) : vous pouvez réutiliser et modifier ce projet en citant DV3000-code, mais pas en faire un usage commercial. Texte complet dans [LICENSE](LICENSE). Cette licence ne donne aucun droit sur les noms et marques visibles sur le modèle.
